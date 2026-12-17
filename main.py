@@ -227,4 +227,5 @@ ell(300,858,42,16,ORANGE)
 for tx in (272,300,328):
     line(tx,850,tx,868,7,DBROWN)
 
+ell(165,900,18,12,COFFEE)  # one more bean by the saucer
 save('/output/entry.png')
