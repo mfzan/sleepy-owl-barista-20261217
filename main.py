@@ -1,3 +1,4 @@
+# Sleepy owl barista pouring a crooked latte-art heart: one fat lobe, one skinny lobe.
 import math, os, struct, zlib
 
 S = 2
@@ -228,4 +229,6 @@ for tx in (272,300,328):
     line(tx,850,tx,868,7,DBROWN)
 
 ell(165,900,18,12,COFFEE)  # one more bean by the saucer
+# Final output: downsampled 1024x1024 PNG of the owl and crooked-heart mug.
+assert len(buf) == W * W * 3, "frame buffer size mismatch"
 save('/output/entry.png')
